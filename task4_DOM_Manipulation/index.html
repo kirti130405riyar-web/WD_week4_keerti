@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header class="header">
+        <h1>Interactive Webpage</h1>
+        <p>JavaScript DOM Manipulation Project</p>
+    </header>
+
+
+    <main class="container">
+
+        
+        <section class="card">
+            <h2>1. Change Text Content</h2>
+
+            <h3 id="mainHeading">Welcome to My Webpage!</h3>
+
+            <p id="description">
+                This is the original webpage content.
+            </p>
+
+            <button id="textButton">Change Text</button>
+        </section>
+
+
+        
+        <section class="card">
+            <h2>2. Change HTML Content</h2>
+
+            <div id="htmlContent" class="content-box">
+                <p>This is the original HTML content.</p>
+            </div>
+
+            <button id="htmlButton">Change HTML Content</button>
+        </section>
+
+
+       
+        <section class="card">
+            <h2>3. Change CSS Styles</h2>
+
+            <div id="styleBox" class="style-box">
+                <p>Click the button to change my style!</p>
+            </div>
+
+            <button id="styleButton">Change CSS Style</button>
+            <button id="resetStyleButton" class="secondary-button">
+                Reset Style
+            </button>
+        </section>
+
+
+        
+        <section class="card">
+            <h2>4. Add New Elements</h2>
+
+            <p>Enter an item name to add it to the list.</p>
+
+            <div class="input-group">
+                <input type="text" id="itemInput"
+                    placeholder="Enter item name">
+
+                <button id="addButton">Add Item</button>
+            </div>
+
+            <ul id="itemList" class="item-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <p id="addMessage" class="message"
+                aria-live="polite"></p>
+        </section>
+
+
+        
+        <section class="card">
+            <h2>5. Remove Elements</h2>
+
+            <p>Click the button to remove the last item from the list.</p>
+
+            <button id="removeButton" class="danger-button">
+                Remove Last Item
+            </button>
+
+            <p id="removeMessage" class="message"
+                aria-live="polite"></p>
+        </section>
+
+
+        
+        <section class="card">
+            <h2>6. Dynamic Webpage Update</h2>
+
+            <p id="dynamicText">
+                Your webpage is ready for dynamic updates.
+            </p>
+
+            <button id="updateButton">Update Webpage</button>
+        </section>
+
+
+        
+        <section class="card">
+            <h2>7. Selecting HTML Elements</h2>
+
+            <p id="selectionText">
+                JavaScript can select HTML elements using DOM methods.
+            </p>
+
+            <button id="selectButton">Select and Highlight Element</button>
+        </section>
+
+
+        
+        <section class="card reset-card">
+            <h2>Reset Project</h2>
+
+            <p>Restore the webpage to its original state.</p>
+
+            <button id="resetButton" class="secondary-button">
+                Reset Everything
+            </button>
+        </section>
+
+    </main>
+
+
+     <footer class="footer">
+        <p>JavaScript DOM Manipulation Assignment | Week 4</p>
+        <p>Created by: Keerti</p>
+    </footer>
+
+    
+</body>
+</html>
