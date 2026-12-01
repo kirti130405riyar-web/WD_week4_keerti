@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Managert</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    
+<header>
+        <h1>Student Record Manager</h1>
+        <p>Manage student records easily using JavaScript</p>
+    </header>
+
+    <main class="container">
+
+      
+        <section class="dashboard">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Marks</h3>
+                <p id="averageMarks">0</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2 id="formTitle">Add Student</h2>
+
+            <form id="studentForm">
+                <input type="hidden" id="studentId">
+
+                <label for="studentName">Student Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <label for="studentRoll">Roll Number</label>
+                <input
+                    type="number"
+                    id="studentRoll"
+                    placeholder="Enter roll number"
+                    min="1"
+                    required
+                >
+
+                <label for="studentCourse">Course</label>
+                <select id="studentCourse" required>
+                    <option value="">Select Course</option>
+                    <option value="BCA">BCA</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="BBA">BBA</option>
+                    <option value="MCA">MCA</option>
+                </select>
+
+                <label for="studentMarks">Marks (Out of 100)</label>
+                <input
+                    type="number"
+                    id="studentMarks"
+                    placeholder="Enter marks"
+                    min="0"
+                    max="100"
+                    required
+                >
+
+                <div class="form-buttons">
+                    <button type="submit" id="saveBtn">Add Student</button>
+                    <button type="button" id="cancelBtn" class="secondary-btn" hidden>
+                        Cancel Edit
+                    </button>
+                </div>
+            </form>
+
+            <p id="formMessage" class="message" aria-live="polite"></p>
+        </section>
+
+       
+        <section class="card">
+            <div class="record-heading">
+                <h2>Student Records</h2>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search by student name..."
+                >
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Roll No.</th>
+                            <th>Course</th>
+                            <th>Marks</th>
+                            <th>Grade</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+                        <!-- JavaScript displays student records here -->
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage" class="empty-message">
+                No student records found.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Mini JavaScript Project | Student Record Manager</p>
+    </footer>
+
+</body>
+</html>
