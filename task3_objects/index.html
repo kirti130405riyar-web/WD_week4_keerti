@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+<header class="header">
+    <h1>Employee Management System</h1>
+    <p>javaScript Object Practical Project</p>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h2>1. Select Employee</h2>
+        <p>Select an employee to view and manage their details.</p>
+        <div class="form-group">
+            <label for="employeeSelect"> Choose Employee</label>
+
+            <select id="employeeSelect">
+                <option value="101">Rahul Sharma</option>
+                <option value="102">priya Sharma</option>
+                <option value="103">Aman Gupta</option>
+            </select>
+
+        </div>
+
+        <button id="viewButton">View EMployee Details</button>
+    </section>
+
+    <section class="card">
+        <h2>2. Employee Information</h2>
+        <div id="employeeDetails" class="details-box">
+            select an employee to view details.
+        </div>
+
+        <div class="object-info">
+            <h3>Object Properties</h3>
+            <div id="objectproperties"></div>
+        </div>
+
+        <div class="object-info">
+            <h3>Object Values</h3>
+            <div id="objectValues"></div>
+        </div>
+
+    </section>
+
+    <section class="card">
+        <h2>3. Access Object Property</h2>
+        <p>ENter a property name to access its values.</p>
+
+        <div class="form-group">
+            <label for="accessProperty">Property Name</label>
+            <input type="text" id="accessProperty" placeholder="example: department">
+        </div>
+
+        <button id="accessButton">Access Property</button>
+        <p id="accessMessage" class="message" aria-live="polite"></p>
+
+    </section>
+
+    <section class="card">
+        <h2>4. Update Object Property</h2>
+        <div class="Form-group">
+            <label for="updateProperty">Property Name</label>
+
+            <input type="text" id="updateProperty" placeholder="Example:salary">
+        </div>
+
+        <div class="form-group">
+            <label for="updateValue">New Value</label>
+            <input type="text" id="updateValue" placeholder="Enter new value">
+        </div>
+
+        <button id="updateButton">Update Property</button>
+        <p id="updateMessage" class="message" aria-live="polite"></p>
+
+    </section>
+
+    <section class="card">
+        <h2>5. Add new Object Property</h2>
+        <div class="form-group">
+            <label for="newProperty">Property Name</label>
+            <input type="text" id="newProperty" placeholder="Example: experience">
+        </div>
+
+        <div class="form-group">
+            <label for="newValue"> Property Value</label>
+            <input type="text" id="newValue" placeholder="ENter property value">
+        </div>
+
+        <button id="addButton">Add New Property</button>
+        <p id="addMessage" class="message" aria-live="polite"></p>
+
+    </section>
+
+<section class="card">
+<h2>6. Remove Object Property</h2>
+
+<div class="form-group">
+    <label for="removeProperty"> Property Name</label>
+    <input type="text" id="removeProperty" placeholder="Example: experience">
+</div>
+
+<button id="removeButton" class="danger-button">Remove Property</button>
+<p id="removeMessage" class="message" aria-live="polite"></p>
+
+</section>
+
+
+<section class="card">
+<h2>7. Refresh EMployee Details</h2>
+<p>Display the latest updated employee information</p>
+<button id="refreshButton">Refresh Details</button>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <p>javaScript Object Assignment | week 4</p>
+    <p>Created by : keerti</p>
+</footer>
+
+
+
+</body>
+</html>
