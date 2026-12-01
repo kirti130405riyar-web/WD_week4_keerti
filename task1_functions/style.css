@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial,  sans-serif;
+    background-color: #f3f6fb;
+    color: #333;
+    line-height: 1.6;
+}
+.header {
+background: linear-gradient(135deg, #243b80, #4267b2);
+color: white;
+text-align: center;
+padding: 35px 15px;
+}
+
+.header{
+    font-size: 16px;
+}
+
+.container{
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.card{
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.card h2 {
+    color: #243b80;
+    margin-bottom: 8px;
+}
+
+.card p{
+    color: #666;
+    margin-bottom: 8px;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none
+}
+
+.form-group input:focus {
+    border-color: #4267b2;
+    box-sizing: 0 0 4px rgba(66, 103, 178, 0.3);
+}
+
+button{
+    background-color: #3155a4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: #1e397c;
+}
+
+.result {
+    margin-top: 18px;
+    padding: 14px;
+    background-color: #eef3ff;
+    border-left: 4px solid #3155a4;
+    border-radius: 5px;
+    color: #243b80;
+    font-weight: 600;
+}
+
+.footer {
+    background-color: #243b80;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+@media  (max-width: 600px){
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .container{
+        width: 94%;
+        margin: 20px auto;
+    }
+    
+    .card {
+        padding: 18px;
+    }
+
+button{
+    width: 100%;
+}
+
+}
