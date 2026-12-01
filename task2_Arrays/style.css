@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: arial, sans-serif;
+    background-color: #f2f5fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header{
+    background: linear-gradient(135deg, #243b80, #4267b2);
+color: white;
+text-align: center;
+padding: 35px 15px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.card h2 {
+    color:  #243b80;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.student-count{
+    background-color: #eaf0ff;
+    color: #243b80;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.student-list {
+    life-style: none;
+}
+.student-list li {
+    background-color: #f5f7fc;
+    border: 1px solid #e1e5ee;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 15px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #4267b2;
+}
+button{
+    background-color: #3155a4;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 5px 3px 5px 0;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1e397c;
+}
+
+.danger-button {
+    background-color: #d64545;
+}
+
+.danger-button:hover {
+    background-color: #a82e2e;
+}
+
+.button_group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.message {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #243b80;
+    overflow-wrap: anywhere;
+}
+
+.iteration-result {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #eef3ff;
+    border-radius: 6px;
+    color: #243b80;
+    min-height: 50px;
+}
+
+.footer{
+    background-color: #243b80;
+    color: white;
+    text-align: centre;
+    padding: 18px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px){
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card{
+        padding: 18px;
+    }
+    .button_group{
+        flex-direction: column;
+    }
+    .button_group button {
+        width: 100%
+    }
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Student Management System</h1>
+        <p>JavaScript Arrays Practical Project</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Student Records</h2>
+            <p>View All student stored in the arrays</p>
+
+            <div class="student-count" id="studentCount"> Total Students:0</div>
+
+            <ul id="studentlist" class="student-list"></ul>
+        </section>
+
+        <section class="card">
+            <h2>1. Add New Student</h2>
+
+            <div class="form-group">
+                <label for="newStudent"> Student Name</label>
+                <input type="text" id="newStudent" placeholder="Enter student name">
+            </div>
+
+            <button id="addButton"> Add Student</button>
+            <p id="addMessage" class="message" aria-live="polite"></p>
+        </section>
+
+        <section class="card">
+            <h2>Access Array Elements</h2>
+            <p>Enter an index to view a student name. Index starts from 0.</p>
+
+            <div class="form-group">
+                <label for="accessIndex">Student Index</label>
+                <input type="number" id="accessIndex" placeholder="Example: 0" min="0" step="1">
+            </div>
+
+            <button id="accessButton">Access Student</button>
+            <p id="accessMessage" class="message" aria-live="polite"></p>
+
+        </section>
+
+        <section class="card">
+            <h2>3. Update Student Name</h2>
+
+            <div class="form-group">
+                <label for="updateIndex">Student Index</label>
+                <input type="number" id="updateIndex" placeholder="Enter inex" min="0" step="1">
+            </div>
+
+            <div class="form-group">
+                <label for="updateName"> New Student Name</label>
+                <input type="text" id="updateName" placeholder="ENter updated name">
+            </div>
+
+            <button id="updateButton">Update Student</button>
+            <p id="updateMessage" class="message" aria-live="polite"></p>
+
+        </section>
+
+        <section class="card">
+            <h2>4. Remove Student</h2>
+            <div class="form-group">
+                <label for="removeIndex">Student Index</label>
+                <input type="number" id="removeIndex" placeholder="Enter Index" min="0" step="1">
+            </div>
+
+            <button id="removeButton" class="danger-button"> Remove Student</button>
+            <p id="removeMessage" class="message" aria-live="polite"></p>
+
+        </section>
+
+        <section class="card">
+            <h2>5. Basic Array Methods</h2>
+            <p>Try different javaScript array methods.</p>
+
+            <div class="button-group">
+                <button id="pushButton"> Add at End (push)</button>
+                <button id="popButton">Remove Last (pop)</button>
+                <button id="unshiButton">Add at Beginning (unshift)</button>
+                <button id="shiftButton">Remove first (shift)</button>
+
+            </div>
+
+            <p id="methodMessage" class="message" aria-live="polite"></p>
+
+        </section>
+
+        <section class="card">
+            <h2>6. Search Student</h2>
+            <div class="form-group">
+                <label for="searchName">Student Name</label>
+                <input type="text" id="searchName" placeholder="Enter name to search">
+            </div>
+
+            <button id="searchButton">Search Student</button>
+            <p id="searchMessage" class="message" aria-live="polite"></p>
+        </section>
+
+        <section class="card">
+            <h2>7. iterate through Array</h2>
+            <p>Display all students using JavaScript forEach() method.</p>
+            <button id="displayButton">Display All Students</button>
+            <div id="iterationResult" class="iteration-result" aria-live="polite">Click the button to display student
+                records.</div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>JavaScript Array Assignment | week 4</p>
+        <p>Created by : keerti</p>
+    </footer>
+
+
+
+
+</body>
+
+</html>
